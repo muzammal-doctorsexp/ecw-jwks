@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "e": "AQAB",
+      "kty": "RSA",
+      "n": "ir8JP7_C_3w0t3VbPsZCSskNUXzwdy997kTXcKGQuNzkkhZoxFABiBPY3gNApidHFYPFjB53Gv6IMnbYi46sMuPgUIA2HT6F0LUKJyMN0N5BjbSQrY4OmkX0-74S1BugOb7uhMtytJ71L7SDXasKavQsxcJKTFsnzCsb08Hqb4oFw5pRsbhVjVcvSLb9SP70hqSq9gugiH5Oe61Qo8ZolVPTlSf2O09A4a1mQvI7hOIsPbFzo_0yEd0NR-ionH2wb0E8ex8ENM49iO_dGjYpnLlvXdpfUtGAv8MyACTtveHOzFZjuDiA4E5wNBn_irOouDk3aiwyPwPgloZkMgtprw",
+      "kid": "pharmacy-app-key-1",
+      "alg": "RS384",
+      "use": "sig"
+    }
+  ]
+}
